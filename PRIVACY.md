@@ -1,6 +1,6 @@
 # Flux Monitor Privacy Policy
 
-Last updated: November 20, 2026.
+Last updated: December 16, 2026.
 
 ## Summary
 
@@ -11,7 +11,7 @@ Last updated: November 20, 2026.
 
 ## Scope
 
-This policy covers the Windows editions of Flux: Flux Lite, the free standalone edition distributed through GitHub releases and WinGet (earlier versions call it "Free"), and Flux Monitor Beta and later editions distributed through Microsoft Store. Features available in your edition and version determine which parts below apply. This revision describes the current Windows beta candidate. Earlier versions may behave as described in the policy supplied with them.
+This policy covers the Windows editions of Flux: Flux Lite, the free standalone edition distributed through GitHub releases and WinGet (earlier versions call it "Free"), and Flux Monitor, distributed through Microsoft Store, including its earlier versions. Features available in your edition and version determine which parts below apply. This revision describes the current Windows release. Earlier versions may behave as described in the policy supplied with them.
 
 This revision was checked against the Windows code only. It does not describe macOS-specific storage locations or behavior in detail. If you use Flux on macOS and have a question, contact us.
 
@@ -21,7 +21,11 @@ This revision was checked against the Windows code only. It does not describe ma
 
 **Settings.** Flux stores your preferences, custom labels, window positions, selected drives and adapters, appearance presets, any storage-tool options left by earlier builds, the time of the last update check, and remote connection settings. Remote settings include device labels, addresses, ports, and pairing credentials. Names, addresses, and paths can contain identifying information.
 
-**Snap Exclusions.** To build its list, the Snap Exclusions picker asks Windows for the titles of visible windows. It lists and saves only Flux's own windows; titles of other programs are discarded and not stored. Rules you save are stored in your settings. Window titles are not included in remote sensor snapshots.
+**Flux Taskbar (Pro).** To find free space, Flux asks Windows where the items on the taskbar are, using Windows' accessibility interface (UI Automation). It reads only each item's position, its kind (for example, a button) and its internal identifier. It does not read the names or titles of your apps or windows, and it does not save this information or send it anywhere. Flux also reads whether the taskbar is light or dark, to match its colors. Your choices, such as the style and where you dropped the readings, are stored in your settings.
+
+**Snapping.** Flux's windows snap to screen edges and to Flux's own other windows. To do this, Flux looks through the open windows and uses only its own; windows of other programs are skipped. A list of excluded windows saved by an earlier version can remain in your settings, and is no longer used. Window titles are not included in remote sensor snapshots.
+
+**Frame rate (FPS tile).** Where CPU temperature support is set up, Flux's elevated sensor helper (Store edition) or sensor service (standalone edition) counts how many frames each DirectX 9, 10, 11 or 12 program shows per second, using Windows' own frame records (the same source Xbox Game Bar uses). Nothing is added to, injected into or read from inside any program. Only the time of each frame and the number of the process that showed it are used; frame contents are never read. The helper and service pass on process numbers, frame rates and 1% lows only (the 1% low is worked out from the last ten seconds of frame times, held in memory only), for at most eight programs, and the standalone service keeps the latest of them in its local sensor file under `%ProgramData%\FluxSensorData`. To show the tile only while you play, the widget looks at those programs in your own session: their program file and folder, which program started them, whether their window is in front or fills the screen, and Windows' own game list (the one Xbox Game Bar keeps), read-only. The tile can show the name of the game you are playing, taken from its program file's name, on this PC only. Settings lists up to ten programs seen drawing since Flux started, kept in memory only and gone when Flux closes; programs you mark "always" or "never" count as a game are saved as file names (for example `mygame.exe`) in Flux's own settings file on this PC. Frame rates are not stored over time, not included in remote sensor snapshots and not uploaded.
 
 **Storage Explorer and storage tools.** Storage Explorer reads local folder names, file names, paths, sizes, and file-system metadata to build an in-memory usage map. It does not read file contents. Scan results are not included in remote sensor snapshots and are not uploaded by Flux. Closing the utility cancels an active scan; a completed map can remain in application memory until it is replaced or Flux closes.
 
@@ -33,6 +37,8 @@ Earlier development builds offered cleanup tools. If you used one, its cleanup p
 
 **Diagnostic logs.** Flux writes a local diagnostic log about startup, window behavior, and runtime problems. It can include timestamps, connection addresses (including the address of a computer that pairs for remote viewing), error messages, and hardware details. The standalone installer also keeps a setup log at `%LOCALAPPDATA%\FluxSetup\setup.log` recording when setup ran, its options (which can include your Windows account identifier), each step, and any error; it stays after uninstall and is replaced once it exceeds a size limit. Flux does not upload logs. Review diagnostic files before sharing them with anyone, including us.
 
+**Crash and freeze record.** Flux keeps a small local record (`flux-crash.log`, beside the diagnostic log) of crashes, freezes and slow starts, and a marker file that exists only while Flux is running so that the next start can tell whether the last one ended properly. The record holds times, the Flux version and edition, how long a freeze lasted, how many times in a row the screen could not be updated, how much memory the PC and Flux were using at that moment and, after a crash, the error code and the name of the program file that Windows reported. To explain how an earlier session ended, Flux reads Windows' own crash and shutdown records on this PC, and keeps only the entries about Flux. For an internal error it holds the name of the source file and the line where it happened, not the error's message. The record does not hold folder paths, your files' names, readings or network addresses. Flux does not upload it.
+
 **Clipboard.** When you choose to copy a key or code, Flux places it on the Windows clipboard. Windows clipboard history or synchronization settings may keep it.
 
 ## Optional remote sharing
@@ -41,7 +47,7 @@ Remote sharing is off by default. Sharing this computer's readings is available 
 
 When you turn sharing on, Flux listens for connections on your network (port 5199 unless you change it). A viewer can connect only if you pair it with a one-time code shown on this computer, or if it has this computer's shared handshake key. A one-time code expires after five minutes, can be used once, stops working after repeated wrong attempts, and is kept only in memory. Pairing gives that viewer its own key. Connections are encrypted with TLS, and viewers check this computer's certificate.
 
-A snapshot sent to a viewer includes CPU, GPU, memory, every enumerated drive (including its mount path and label), every enumerated network interface (including its adapter name), and a timestamp. It is not limited to visible tiles or to the drive or adapter selected for display. It does not include your computer name, Windows user name, window titles, file names, file contents, network packet contents, or browsing history.
+A snapshot sent to a viewer includes CPU, GPU, memory, every enumerated drive (including its mount path and label), every enumerated network interface (including its adapter name), and a timestamp. It is not limited to visible tiles or to the drive or adapter selected for display. It does not include your computer name, Windows user name, window titles, the programs you run or their frame rates, file names, file contents, network packet contents, or browsing history.
 
 Remote sharing is designed for a trusted local network. Flux does not send snapshots through any server we operate. Flux does not announce itself on the network; a viewer must be given this computer's address. In the standalone edition, the installer adds a Windows Firewall rule by default (you can untick it) that allows Flux's sharing port on the Private network profile from the local subnet; it is added before sharing is turned on, but nothing listens until you turn sharing on. Turning sharing off does not remove the rule; uninstalling does. The Microsoft Store edition does not create firewall rules; Windows and your other firewall settings decide whether viewers can reach it. Other firewall rules, VPNs, routing, or port forwarding can change who can reach your computer.
 
@@ -79,7 +85,8 @@ We take reasonable steps in how Flux is built, but no software or network is com
 ## Retention and deletion
 
 - Settings, pairing information, and storage-tool records remain until you remove or replace them. Turning off sharing does not delete saved keys.
-- The main diagnostic log grows over time and is replaced at a later launch once it exceeds a size limit. There is no fixed age-based deletion period for local files.
+- The main diagnostic log grows over time and is replaced at a later launch once it exceeds a size limit.
+- The crash and freeze record keeps only its newer half once it passes about 100 KB. There is no fixed age-based deletion period for local files.
 - The standalone sensor snapshot is overwritten as readings change. Stopping or uninstalling Flux does not delete the last snapshot, setup diagnostics under ProgramData, or the setup log under `%LOCALAPPDATA%\FluxSetup`.
 - The Store edition's temperature helper exits when Flux exits and does not keep its readings. Store ownership information is not saved between sessions.
 - Uninstalling the standalone edition removes Flux's program files, shortcuts, startup entry, sensor service (when it is safe to do so), and firewall rule. It keeps your settings unless you choose the option to remove them. The shared PawnIO driver remains installed; manage it separately in Windows.

@@ -1,54 +1,82 @@
 # Flux Monitor
 
-**See how your PC is running without leaving what you're doing.**
-Flux Monitor keeps live CPU, GPU, memory, network and disk readings in a compact
-desktop widget, and Storage Explorer shows which folders fill your drives.
+**Your PC's readings, right in the Windows taskbar.**
+CPU, GPU, memory, network, disk and FPS, in the taskbar with Flux Pro and in a free desktop widget.
 
-[![Release](https://img.shields.io/badge/release-v1.0.2-5898a0)](https://github.com/matthew-hakes/FluxMonitor/releases/tag/v1.3.17)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F71-2ea44f)](https://www.virustotal.com/gui/file/0bda8fa3919471d982bc8d09ab4a756fba118b9d0f019489ef6d1cd058e21164)
+[![Release](https://img.shields.io/badge/release-v1.1.0-5898a0)](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Flux%20Monitor-0078d4)](https://apps.microsoft.com/detail/9NNJ4SC1L8Z3)
 
-This repository provides downloads and documentation. The application source is private.
+![Flux Taskbar on a Windows 11 desktop, with the widget in its Flux look](docs/images/flux-taskbar.jpg)
 
-## Screenshots
+[**Get it from the Microsoft Store**](https://apps.microsoft.com/detail/9NNJ4SC1L8Z3) (free, with the optional Pro upgrade) ·
+[**Download Flux Lite**](https://github.com/matthew-hakes/FluxMonitor/releases/latest) (free widget only) ·
+[**See it moving**](https://matthewhakes.com/flux)
 
-### Flux Lite
+Pictures show sample readings and sample files. This repository provides downloads and
+documentation. The application source is private.
+
+## Flux Taskbar (Flux Pro)
+
+![Flux Taskbar as a Table, Meters and Graphs](docs/images/flux-taskbar-styles.jpg)
+
+- **Three styles:** Table, Meters or Graphs.
+- **Three sizes:** Compact, Standard or Detailed. Detailed shows usage, temperature, clock speed,
+  memory, download and upload, and disk reads and writes together.
+- **It fits in.** Flux uses the taskbar's own colors, light or dark, on Windows 10 and 11.
+- **It gives way.** Your apps are never pushed aside. When space is short Flux shows less, and it
+  steps out of the way when there is no room.
+- **It goes where you want.** Left or right of your apps, or drag it anywhere free along the taskbar.
+- **Click** it to show or hide the widget. **Right-click** it for settings.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="docs/images/at-a-glance.png"><img src="docs/images/at-a-glance.png" alt="Flux widgets showing live CPU, GPU, memory, network and disk readings"></a><br><b>Your PC at a glance.</b> Live CPU, GPU, memory, network and disk, in Light or Dark.</td>
-    <td width="50%" valign="top"><a href="docs/images/storage-explorer.png"><img src="docs/images/storage-explorer.png" alt="Storage Explorer"></a><br><b>Storage Explorer.</b> Scans a whole drive in seconds and shows which folders and files fill it. Flux never moves or deletes your files.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="docs/images/horizontal.png"><img src="docs/images/horizontal.png" alt="Flux docked horizontally with a clock tile"></a><br><b>Vertical or horizontal.</b> Add a clock, reorder tiles and dock Flux along any screen edge.</td>
-    <td width="50%" valign="top"><a href="docs/images/light-dark.png"><img src="docs/images/light-dark.png" alt="Flux in Light and Dark"></a><br><b>Light and Dark.</b> Switch with one click. Sizes, fonts and tiles stay as you set them.</td>
+    <td width="50%" valign="top"><a href="docs/images/flux-taskbar-light.jpg"><img src="docs/images/flux-taskbar-light.jpg" alt="Flux Taskbar on a light desktop"></a><br><b>Light or dark.</b> Flux follows the taskbar.</td>
+    <td width="50%" valign="top"><a href="docs/images/flux-taskbar-settings.jpg"><img src="docs/images/flux-taskbar-settings.jpg" alt="The Taskbar page in Flux settings"></a><br><b>One page of options.</b> Style, size, position and readings.</td>
   </tr>
 </table>
 
-### Pro (Microsoft Store)
+Flux Taskbar needs Flux Pro, which is bought once inside the Microsoft Store app. The Flux Lite
+download on this page does not include it and cannot be upgraded.
+
+## The free widget
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="docs/images/pro-skins.png"><img src="docs/images/pro-skins.png" alt="A row of hand-crafted material skins"></a><br><b>Hand-crafted skins.</b> Stained glass, porcelain, opal, a circuit board, brass instruments and more.</td>
-    <td width="50%" valign="top"><a href="docs/images/pro-skin-detail.png"><img src="docs/images/pro-skin-detail.png" alt="Three material skins showing live readings"></a><br><b>Every material, live.</b> Each skin redraws the same readings in its own style.</td>
+    <td colspan="2" valign="top"><a href="docs/images/classic.jpg"><img src="docs/images/classic.jpg" alt="The Classic widget, tall and wide, dark and light"></a><br><b>Classic.</b> Tall or wide, light or dark, with the tiles you choose.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="docs/images/pro-colors.png"><img src="docs/images/pro-colors.png" alt="Seven Classic themes, each in a different color scheme"></a><br><b>Themes and colors.</b> Mix any of the 21 Classic themes with colors of your own, then save the look.</td>
-    <td width="50%" valign="top"><a href="docs/images/pro-alerts.png"><img src="docs/images/pro-alerts.png" alt="A tile warming and then flashing red past its limit"></a><br><b>Tile Alerts.</b> Readings warm as they climb, and the tile flashes past your limit.</td>
+    <td colspan="2" valign="top"><a href="docs/images/storage-explorer.jpg"><img src="docs/images/storage-explorer.jpg" alt="Storage Explorer with sample files"></a><br><b>Storage Explorer (Pro).</b> See which folders and files fill a drive. It only reads sizes and never changes your files.</td>
+  </tr>
+</table>
+
+## More in Flux Pro
+
+<table>
+  <tr>
+    <td colspan="2" valign="top"><a href="docs/images/looks.jpg"><img src="docs/images/looks.jpg" alt="All 22 looks"></a><br><b>22 looks.</b> Five have moving scenery: Cold Window, Low Fog, Pines, Ridges and Veils. The last one shown, Classic, is free.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="docs/images/pro-game-mode.png"><img src="docs/images/pro-game-mode.png" alt="Game Mode glass bar over three games in different screen positions"></a><br><b>Game Mode.</b> One hotkey adds a slim glass bar of readings on any screen edge.</td>
-    <td width="50%" valign="top"><a href="docs/images/pro-remote.png"><img src="docs/images/pro-remote.png" alt="Remote monitoring with device tabs and a pop-out window"></a><br><b>Remote monitoring.</b> Watch up to four other PCs on your network, in tabs or their own windows.</td>
+    <td width="50%" valign="top"><a href="docs/images/fps.jpg"><img src="docs/images/fps.jpg" alt="FPS in the widget and in the taskbar"></a><br><b>FPS in the taskbar.</b> It joins the bar when a game starts.</td>
+    <td width="50%" valign="top"><a href="docs/images/game-mode.jpg"><img src="docs/images/game-mode.jpg" alt="Game Mode figures in the corner of a game"></a><br><b>Game Mode.</b> Just the figures, while you play.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/images/alerts.jpg"><img src="docs/images/alerts.jpg" alt="The CPU reading glowing red in the widget and the taskbar"></a><br><b>Alerts.</b> The CPU or GPU glows when it passes your limit.</td>
+    <td width="50%" valign="top"><a href="docs/images/colors.jpg"><img src="docs/images/colors.jpg" alt="One look in five colors"></a><br><b>Your colors.</b> Ready-made or your own, with five saved looks.</td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top"><a href="docs/images/other-pcs.jpg"><img src="docs/images/other-pcs.jpg" alt="This PC and another PC side by side"></a><br><b>Your other PCs.</b> Watch up to four on your network.</td>
   </tr>
 </table>
 
 ## Release status
 
-The latest Windows download is **Flux Lite v1.0.2**, the free standalone edition
+The latest Windows download is **Flux Lite v1.1.0**, the free standalone edition
 (called "Flux Free" up to v1.3.14). See its
-[release notes](https://github.com/matthew-hakes/FluxMonitor/releases/tag/v1.3.17)
-for what changed. The Microsoft Store edition and its Pro upgrade are in private
-beta and are not publicly available yet.
+[release notes](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
+for what changed. Flux Monitor is also free in the
+[Microsoft Store](https://apps.microsoft.com/detail/9NNJ4SC1L8Z3), where the optional
+Pro upgrade is available.
 
 The macOS release stays on
 [v1.3.0](https://github.com/matthew-hakes/FluxMonitor/releases/tag/v1.3.0).
@@ -63,14 +91,17 @@ features; they differ only in how they are installed and updated.
 
 | Feature | Flux Lite (standalone) | Flux Lite (Store) | Flux Pro (Store) |
 | --- | :---: | :---: | :---: |
-| Live CPU, GPU, RAM, Network, Disk and Clock tiles | ✓ | ✓ | ✓ |
-| Storage Explorer | ✓ | ✓ | ✓ |
-| Light and Dark, built-in skins, fonts, layout and opacity | ✓ | ✓ | ✓ |
+| **Flux Taskbar**: your readings in the Windows taskbar | — | — | ✓ |
+| Classic look, in Light, Dark or Auto | ✓ | ✓ | ✓ |
+| 21 more looks, five of them with moving scenery | — | — | ✓ |
+| CPU, GPU, memory, network, disk and clock tiles | ✓ | ✓ | ✓ |
+| FPS while you play | ✓ | ✓ | ✓ |
+| Storage Explorer | — | — | ✓ |
+| Tall or wide, compact tiles, size and opacity | ✓ | ✓ | ✓ |
 | Optional sharing of this PC's readings on your local network | ✓ | ✓ | ✓ |
-| Hand-crafted material skins | — | — | ✓ |
-| Custom colors, theme palettes and saved appearances | — | — | ✓ |
-| Tile Alerts | — | — | ✓ |
-| Game Mode overlay | — | — | ✓ |
+| Ready-made colors, your own colors and five saved looks | — | — | ✓ |
+| Alerts that glow | — | — | ✓ |
+| Game Mode | — | — | ✓ |
 | Remote viewing of up to four other PCs, with pop-out windows | — | — | ✓ |
 
 Pro is a one-time, non-expiring add-on purchased inside the Microsoft Store app.
@@ -78,11 +109,20 @@ It is not a subscription or a separate installer. Purchase and restore use the
 Microsoft account that owns the app. The standalone Flux Lite download does not
 accept Store licenses or activation codes.
 
-Beta licenses apply to the beta product; do not assume they transfer to a future
-production app. Pricing and availability will be announced with the public release.
+Pro costs $4.99 in the US; the Store shows the price for your region.
 
 Standalone updates use this GitHub release channel. Store installations update
 through the Microsoft Store and show a changelog in Settings instead.
+
+### FPS
+
+Turn on the FPS tile in Settings, under Tiles. It appears when a game starts and
+leaves when it ends. It covers DirectX 9, 10, 11 and 12 games, and Vulkan games where
+the graphics driver shows them through DirectX. OpenGL games may show a dash. Flux
+reads Windows' own frame records, so nothing is added to your game. FPS needs the same
+sensor support as CPU temperature (see below) and is shown on this PC only. If Flux
+misses a game, or counts a program that is not one, set it in the FPS section of Settings.
+The tile also shows the 1% low and the frame time. With Flux Pro, FPS can show in the taskbar too.
 
 ### Remote monitoring
 
@@ -98,16 +138,16 @@ authorized to monitor.
 
 ### Windows
 
-1. Download `flux-lite-setup-v1.0.2.exe` and its `.sha256` file from the
-   [v1.0.2 release](https://github.com/matthew-hakes/FluxMonitor/releases/tag/v1.3.17).
+1. Download `flux-lite-setup-v1.1.0.exe` and its `.sha256` file from the
+   [latest release](https://github.com/matthew-hakes/FluxMonitor/releases/latest).
 2. Check that the file matches the published checksum:
 
    ```powershell
-   Get-FileHash .\flux-lite-setup-v1.0.2.exe -Algorithm SHA256
+   Get-FileHash .\flux-lite-setup-v1.1.0.exe -Algorithm SHA256
    ```
 
-   - SHA-256: `0BDA8FA3919471D982BC8D09AB4A756FBA118B9D0F019489EF6D1CD058E21164`
-   - VirusTotal: **0 / 71**, [view the scan](https://www.virustotal.com/gui/file/0bda8fa3919471d982bc8d09ab4a756fba118b9d0f019489ef6d1cd058e21164)
+   - SHA-256: `eb9834fe6ee6a69da2a55d42049d70a7e3575eed75275ac3b5e12d950fed2bc2`
+   - VirusTotal: **0 / 68** — [view the scan](https://www.virustotal.com/gui/file/eb9834fe6ee6a69da2a55d42049d70a7e3575eed75275ac3b5e12d950fed2bc2)
 
 3. Run the installer.
 
@@ -142,12 +182,13 @@ installation and sensor details.
 Readings depend on the device, firmware, drivers and permissions. Check Windows
 Server compatibility for your specific release and system.
 
-## CPU temperature on Windows
+## CPU temperature and FPS on Windows
 
-CPU temperature uses the optional third-party
-[PawnIO](https://pawnio.eu/) driver. Usage and clock readings work without it.
+CPU temperature and FPS use Flux's sensor support, which is set up together with the
+optional third-party [PawnIO](https://pawnio.eu/) driver. Usage and clock readings work
+without it.
 
-- **Standalone:** tick the PawnIO option in setup, use **Temp: set up** on the CPU
+- **Standalone:** leave the sensor support option ticked in setup, use **Temp: set up** on the CPU
   tile later, or add `--with-cpu-temp` to a silent install. Flux runs the official,
   unmodified PawnIO installer it ships with, after checking it, and Windows asks
   for administrator approval.
