@@ -65,7 +65,8 @@ download on this page does not include it and cannot be upgraded.
     <td width="50%" valign="top"><a href="docs/images/colors.jpg"><img src="docs/images/colors.jpg" alt="One look in five colors"></a><br><b>Your colors.</b> Ready-made or your own, with five saved looks.</td>
   </tr>
   <tr>
-    <td colspan="2" valign="top"><a href="docs/images/other-pcs.jpg"><img src="docs/images/other-pcs.jpg" alt="This PC and another PC side by side"></a><br><b>Your other PCs.</b> Watch up to four on your network.</td>
+    <td width="50%" valign="top"><a href="docs/images/other-pcs.jpg"><img src="docs/images/other-pcs.jpg" alt="This PC and another PC side by side"></a><br><b>Your other PCs.</b> Monitor up to four on your network.</td>
+    <td width="50%" valign="top"><a href="docs/images/pairing.jpg"><img src="docs/images/pairing.jpg" alt="The Remote window showing a six-character code, beside the readings of another PC"></a><br><b>Pair with one code.</b> Show a code on one PC, type it on the other.</td>
   </tr>
 </table>
 
