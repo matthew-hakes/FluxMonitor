@@ -3,7 +3,7 @@
 **Your PC's readings, right in the Windows taskbar.**
 CPU, GPU, memory, network, disk and FPS, in the taskbar with Flux Pro and in a free desktop widget.
 
-[![Release](https://img.shields.io/badge/release-v1.1.2-5898a0)](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
+[![Release](https://img.shields.io/badge/release-v1.1.3-5898a0)](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Flux%20Monitor-0078d4)](https://apps.microsoft.com/detail/9NNJ4SC1L8Z3)
 
@@ -72,7 +72,7 @@ download on this page does not include it and cannot be upgraded.
 
 ## Release status
 
-The latest Windows download is **Flux Lite v1.1.2**, the free standalone edition
+The latest Windows download is **Flux Lite v1.1.3**, the free standalone edition
 (called "Flux Free" up to v1.3.14). See its
 [release notes](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
 for what changed. Flux Monitor is also free in the
@@ -130,7 +130,8 @@ The tile also shows the 1% low and the frame time. With Flux Pro, FPS can show i
 Sharing this PC's readings is optional, off by default and available in Flux Lite.
 Monitoring other PCs requires Pro. Pairing is one six-character code: press
 Show a code on the PC to be monitored and type it on the other PC. Flux finds
-that PC on your own network by itself, or you can type its address. Flux does
+that PC on your own network by itself, or you can type its address. If your
+router later gives a paired PC a new address, Flux finds it again. Flux does
 not announce itself on the network. Connections use TLS with certificate
 pinning, and each paired PC has its own key that can be removed at any time.
 Turn on sharing only on a trusted local network, and only for computers you are
@@ -140,16 +141,16 @@ authorized to monitor.
 
 ### Windows
 
-1. Download `flux-lite-setup-v1.1.2.exe` and its `.sha256` file from the
+1. Download `flux-lite-setup-v1.1.3.exe` and its `.sha256` file from the
    [latest release](https://github.com/matthew-hakes/FluxMonitor/releases/latest).
 2. Check that the file matches the published checksum:
 
    ```powershell
-   Get-FileHash .\flux-lite-setup-v1.1.2.exe -Algorithm SHA256
+   Get-FileHash .\flux-lite-setup-v1.1.3.exe -Algorithm SHA256
    ```
 
-   - SHA-256: `430cd9367e04f10707f1da1e99c3e7b4a974f2f8979514ac94b364a99bf50086`
-   - VirusTotal: **0 / 69** — [view the scan](https://www.virustotal.com/gui/file/430cd9367e04f10707f1da1e99c3e7b4a974f2f8979514ac94b364a99bf50086)
+   - SHA-256: `aedfa19f60e866e192ff4116dfee900e8c79edf58eda0be4ca1b6723d0060bb5`
+   - VirusTotal: **0 / 69** — [view the scan](https://www.virustotal.com/gui/file/aedfa19f60e866e192ff4116dfee900e8c79edf58eda0be4ca1b6723d0060bb5)
 
 3. Run the installer.
 
