@@ -3,7 +3,7 @@
 **Your PC's readings, right in the Windows taskbar.**
 CPU, GPU, memory, network, disk and FPS, in the taskbar with Flux Pro and in a free desktop widget.
 
-[![Release](https://img.shields.io/badge/release-v1.1.4-5898a0)](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
+[![Release](https://img.shields.io/badge/release-v1.1.3-5898a0)](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Flux%20Monitor-0078d4)](https://apps.microsoft.com/detail/9NNJ4SC1L8Z3)
 
@@ -43,7 +43,7 @@ download on this page does not include it and cannot be upgraded.
 
 <table>
   <tr>
-    <td colspan="2" valign="top"><a href="docs/images/ledger.jpg"><img src="docs/images/ledger.jpg" alt="The Ledger widget, tall and wide, dark and light"></a><br><b>Ledger.</b> Labels and figures in neat lines. Tall or wide, light or dark, with the tiles you choose. (The Store edition gets Ledger with its 1.1.4 update.)</td>
+    <td colspan="2" valign="top"><a href="docs/images/classic.jpg"><img src="docs/images/classic.jpg" alt="The Classic widget, tall and wide, dark and light"></a><br><b>Classic.</b> Tall or wide, light or dark, with the tiles you choose.</td>
   </tr>
   <tr>
     <td colspan="2" valign="top"><a href="docs/images/storage-explorer.jpg"><img src="docs/images/storage-explorer.jpg" alt="Storage Explorer with sample files"></a><br><b>Storage Explorer (Pro).</b> See which folders and files fill a drive. It only reads sizes and never changes your files.</td>
@@ -54,7 +54,7 @@ download on this page does not include it and cannot be upgraded.
 
 <table>
   <tr>
-    <td colspan="2" valign="top"><a href="docs/images/looks.jpg"><img src="docs/images/looks.jpg" alt="All 22 looks"></a><br><b>22 looks.</b> Five have moving scenery: Cold Window, Low Fog, Pines, Ridges and Veils. The first one shown, Ledger, is free.</td>
+    <td colspan="2" valign="top"><a href="docs/images/looks.jpg"><img src="docs/images/looks.jpg" alt="All 22 looks"></a><br><b>22 looks.</b> Five have moving scenery: Cold Window, Low Fog, Pines, Ridges and Veils. The last one shown, Classic, is free.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="docs/images/fps.jpg"><img src="docs/images/fps.jpg" alt="FPS in the widget and in the taskbar"></a><br><b>FPS in the taskbar.</b> It joins the bar when a game starts.</td>
@@ -72,7 +72,7 @@ download on this page does not include it and cannot be upgraded.
 
 ## Release status
 
-The latest Windows download is **Flux Lite v1.1.4**, the free standalone edition
+The latest Windows download is **Flux Lite v1.1.3**, the free standalone edition
 (called "Flux Free" up to v1.3.14). See its
 [release notes](https://github.com/matthew-hakes/FluxMonitor/releases/latest)
 for what changed. Flux Monitor is also free in the
@@ -93,7 +93,7 @@ features; they differ only in how they are installed and updated.
 | Feature | Flux Lite (standalone) | Flux Lite (Store) | Flux Pro (Store) |
 | --- | :---: | :---: | :---: |
 | **Flux Taskbar**: your readings in the Windows taskbar | — | — | ✓ |
-| Ledger look, in Light, Dark or Auto | ✓ | ✓ | ✓ |
+| Classic look, in Light, Dark or Auto | ✓ | ✓ | ✓ |
 | 21 more looks, five of them with moving scenery | — | — | ✓ |
 | CPU, GPU, memory, network, disk and clock tiles | ✓ | ✓ | ✓ |
 | FPS while you play | ✓ | ✓ | ✓ |
@@ -141,16 +141,16 @@ authorized to monitor.
 
 ### Windows
 
-1. Download `flux-lite-setup-v1.1.4.exe` and its `.sha256` file from the
+1. Download `flux-lite-setup-v1.1.3.exe` and its `.sha256` file from the
    [latest release](https://github.com/matthew-hakes/FluxMonitor/releases/latest).
 2. Check that the file matches the published checksum:
 
    ```powershell
-   Get-FileHash .\flux-lite-setup-v1.1.4.exe -Algorithm SHA256
+   Get-FileHash .\flux-lite-setup-v1.1.3.exe -Algorithm SHA256
    ```
 
-   - SHA-256: `355e05294cec9e000b347f130779cd5837faf3be32a74d24b864ce602cb2e3b7`
-   - VirusTotal: **0 / 70** — [view the scan](https://www.virustotal.com/gui/file/355e05294cec9e000b347f130779cd5837faf3be32a74d24b864ce602cb2e3b7)
+   - SHA-256: `aedfa19f60e866e192ff4116dfee900e8c79edf58eda0be4ca1b6723d0060bb5`
+   - VirusTotal: **0 / 69** — [view the scan](https://www.virustotal.com/gui/file/aedfa19f60e866e192ff4116dfee900e8c79edf58eda0be4ca1b6723d0060bb5)
 
 3. Run the installer.
 
@@ -179,8 +179,7 @@ installation and sensor details.
 
 ### Requirements
 
-- Windows 10 or 11, x64. The looks that move use a graphics card with DirectX 11 or 12 when
-  there is one. Ledger does not need it.
+- Windows 10 or 11, x64, with a compatible graphics driver.
 - macOS 12 or later on Apple Silicon (arm64) for the Mac release.
 
 Readings depend on the device, firmware, drivers and permissions. Check Windows
@@ -197,9 +196,8 @@ without it.
   unmodified PawnIO installer it ships with, after checking it, and Windows asks
   for administrator approval.
 - **Microsoft Store:** the widget, local network features and purchases run with
-  normal user rights. Temperature setup asks for administrator approval
-  once. It adds one scheduled task, which runs only while Flux is open; remove it in
-  Settings, under Tools.
+  normal user rights. Temperature setup asks for administrator approval when you
+  use it. The Store edition adds no permanent sensor task or service.
 
 PawnIO installs its own shared driver, and uninstalling Flux does not remove it.
 Not every processor or motherboard reports temperatures.
